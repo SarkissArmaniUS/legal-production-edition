@@ -1,6 +1,6 @@
 import { useId } from "react";
 
-/** ORDEN mark (three pillars) — vector version. Print/social media file: /public/logo-mark.svg */
+/** ORDEN mark (three pillars) — vector version. Print/social file: /public/logo-mark.svg */
 export function LogoMark({ className = "" }: { className?: string }) {
   const id = `lm${useId().replace(/:/g, "")}`;
   return (

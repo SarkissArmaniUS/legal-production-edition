@@ -1,7 +1,7 @@
 import { LogoMark } from "@/components/ui/LogoMark";
 
-// Sign + text wordmark (text remains in HTML for SEO).
-// group-data-[scrolled=true]/header — shrinks only inside the compressed header, does not apply in footer.
+// Logo + text wordmark (text remains in HTML for SEO).
+// group-data-[scrolled=true]/header — shrinks only inside compressed header, doesn't affect footer.
 export function Logo({ className = "" }: { className?: string }) {
   return (
     <span className={`inline-flex items-center gap-3 ${className}`}>

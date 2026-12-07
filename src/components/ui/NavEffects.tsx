@@ -1,6 +1,13 @@
 "use client";
 import { useEffect } from "react";
 
+/**
+ * Navigation behavior:
+ * 1) header compresses on scroll and expands only at the very top;
+ * 2) after clicking a menu item, the section briefly "flashes" gold;
+ * 3) the active menu item is highlighted on scroll (scrollspy);
+ * 4) the mobile menu closes after selection.
+ */
 export function NavEffects() {
   useEffect(() => {
     const header = document.querySelector<HTMLElement>("header[data-scrolled]");
@@ -19,7 +26,7 @@ export function NavEffects() {
         else if (y <= 0) header.dataset.scrolled = "false";
       });
     };
-    // spacer = expanded header height, measure only when not compressed
+    // spacer = height of the expanded header, measured only when it is not compressed
     const measure = () => {
       if (header && spacer && header.dataset.scrolled !== "true") spacer.style.height = `${header.offsetHeight}px`;
     };
@@ -32,7 +39,7 @@ export function NavEffects() {
     // --- section flash after click ---
     const flash = (el: HTMLElement) => {
       el.classList.remove("flash-target");
-      void el.offsetWidth; // restart animation
+      void el.offsetWidth; // trigger reflow
       el.classList.add("flash-target");
       window.setTimeout(() => el.classList.remove("flash-target"), 1600);
     };

@@ -1,8 +1,6 @@
-export default function AdminPage() {
-  return (
-    <div>
-      <h1>Admin Dashboard</h1>
-      <p>Welcome to the admin area.</p>
-    </div>
-  );
+import { requireAdmin } from "@/lib/adminAuth";
+
+export default async function AdminHome() {
+    const admin = await requireAdmin();
+    return <p className="text-muted">Logged in as: {admin.email}</p>;
 }
