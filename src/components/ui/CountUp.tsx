@@ -6,7 +6,7 @@ import { useGSAP } from "@gsap/react";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
-/** Counter: the HTML immediately has the final value ("500+"), counts from 0 when it appears on the screen. */
+/** Counter: HTML immediately has the final value ("500+"), counts from 0 when visible on screen. */
 export function CountUp({ value, delay = 0 }: { value: string; delay?: number }) {
   const ref = useRef<HTMLSpanElement>(null);
   useGSAP(() => {

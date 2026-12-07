@@ -5,7 +5,7 @@ import { useGSAP } from "@gsap/react";
 
 gsap.registerPlugin(useGSAP);
 
-/** Hero entry animation: elements with data-hero appear one by one. The initial state (opacity 0) is set by the .js CSS class, so no flashing. */
+/** Hero entry animation: elements with data-hero appear sequentially. Initial state (opacity 0) is set by the .js CSS class, so no flickering. */
 export function HeroMotion({ children, className = "" }: { children: React.ReactNode; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
   useGSAP(() => {

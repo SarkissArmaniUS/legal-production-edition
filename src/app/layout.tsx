@@ -9,13 +9,13 @@ import Script from "next/script";
 const cormorant = Cormorant_Garamond({ subsets: ["cyrillic", "latin"], weight: ["400", "500", "600"], variable: "--font-cormorant", display: "swap" });
 const manrope = Manrope({ subsets: ["cyrillic", "latin"], variable: "--font-manrope", display: "swap" });
 
-// Demo on Vercel is not indexed until the client approves. After approval: NEXT_PUBLIC_INDEXABLE=true
+// Demo on Vercel is not indexed until approved by the client. After approval: NEXT_PUBLIC_INDEXABLE=true
 const indexable = process.env.NEXT_PUBLIC_INDEXABLE === "true";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name} — Law Firm in Poltava`, template: `%s | ${site.name}` },
-  description: "Lawyers and attorneys to protect your rights: military, criminal, administrative, and civil law. Office in Poltava, consulting throughout Ukraine.",
+  title: { default: `${site.name} — law firm in Poltava`, template: `%s | ${site.name}` },
+  description: "Lawyers and attorneys to protect your rights: military, criminal, administrative, and civil law. Office in Poltava, consultations throughout Ukraine.",
   alternates: { canonical: "/" },
   openGraph: { type: "website", locale: "en_US", siteName: site.name, url: "/" },
   robots: indexable ? { index: true, follow: true } : { index: false, follow: false },

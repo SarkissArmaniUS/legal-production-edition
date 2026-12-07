@@ -2,8 +2,8 @@ import Image from "next/image";
 import { Parallax } from "@/components/ui/Parallax";
 
 /**
- * Hero background. If image is passed (path in /public), photo stands on the right, and on the left is dimming under the text.
- * Beams, grain, and vignette — pure CSS on top (or instead of a photo if it's not available yet).
+ * Hero background. If image is passed (path in /public), the photo is on the right, with a gradient fade on the left for text.
+ * Beams, grain, and vignette are pure CSS on top (or instead of photo if it's missing).
  */
 export function HeroBackdrop({ variant = "beam", image = null }: { variant?: "beam" | "pillars"; image?: string | null }) {
   return (

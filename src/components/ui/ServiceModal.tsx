@@ -38,7 +38,7 @@ export function ServiceModal({ service, romanIndex }: ServiceModalProps) {
                 onClick={() => setOpen(true)}
                 className="mt-2 cursor-pointer text-left text-xs uppercase tracking-[0.18em] text-gold-500 group-hover:text-gold-300 sm:order-3 sm:mt-4 sm:text-sm after:absolute after:inset-0"
             >
-                Read more<span className="sr-only"> about {service.title.toLowerCase()}</span>
+                Details<span className="sr-only"> about {service.title.toLowerCase()}</span>
             </button>
 
             {open &&
@@ -58,7 +58,7 @@ export function ServiceModal({ service, romanIndex }: ServiceModalProps) {
                             <div className="flex items-start justify-between gap-4 border-b border-line p-6 sm:p-8">
                                 <div>
                                     <p className="eyebrow">
-                                        Practice area{romanIndex ? ` · ${romanIndex}` : ""}
+                                        Practice Area{romanIndex ? ` · ${romanIndex}` : ""}
                                     </p>
                                     <h3
                                         id="service-modal-title"

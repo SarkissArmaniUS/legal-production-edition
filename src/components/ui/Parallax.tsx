@@ -6,7 +6,7 @@ import { useGSAP } from "@gsap/react";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
-/** Shifts the decorative background slower than the scroll (y > 0) or faster (y < 0). */
+/** Shifts the decorative background slower than scroll (y > 0) or faster (y < 0). */
 export function Parallax({ children, className = "", y = 80 }: { children: React.ReactNode; className?: string; y?: number }) {
   const ref = useRef<HTMLDivElement>(null);
   useGSAP(() => {

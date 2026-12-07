@@ -2,13 +2,13 @@ import { Parallax } from "@/components/ui/Parallax";
 
 export type BackdropVariant = "grid" | "glowLeft" | "glowRight" | "pillarsLeft" | "beamRight" | "ghost" | "arcs";
 
-/** Decorative section background in pure CSS. Each section gets its own variant so the page doesn't repeat. */
+/** Decorative section background with pure CSS. Each section gets its own version so the page doesn't repeat. */
 export function SectionBackdrop({ variant }: { variant: BackdropVariant }) {
   const fade = "[mask-image:linear-gradient(to_bottom,transparent,black_25%,black_75%,transparent)]";
   return (
     <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
       {variant === "grid" && (
-        // 5 vertical lines = 5 columns of services
+        // 5 vertical lines = 5 service columns
         <div className={`absolute inset-0 bg-[linear-gradient(to_right,rgb(255_255_255/0.06)_1px,transparent_1px)] bg-[size:20%_100%] ${fade}`} />
       )}
       {variant === "glowLeft" && <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_55%_at_0%_100%,rgb(201_169_106/0.16),transparent)]" />}

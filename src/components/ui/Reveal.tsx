@@ -8,10 +8,10 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 /**
  * Scroll animation for a group of elements. Content is in HTML immediately (SEO/LCP), animation starts after hydration.
- * data-reveal            — appearance from below in turn (data-x="-50" — from the side)
+ * data-reveal            — appear from bottom sequentially (data-x="-50" — from side)
  * data-line              — line "drawn" from left to right
- * data-pop               — marker appears with a spring
- * data-zoom              — slow zoom-in (for photos)
+ * data-pop               — marker appears with spring
+ * data-zoom              — slow zoom (for photos)
  */
 export function Reveal({ children, className = "", as: Tag = "div" }: { children: React.ReactNode; className?: string; as?: "div" | "ul" | "ol" }) {
   const ref = useRef<HTMLDivElement>(null);
