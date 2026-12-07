@@ -1,0 +1,212 @@
+src/components/ui/LogoMark.tsx:/** Знак ORDEN (три стовпи) — векторна версія. Файл для друку/соцмереж: /public/logo-mark.svg */
+src/components/ui/ServiceModal.tsx:                Детальніше<span className="sr-only"> про {service.title.toLowerCase()}</span>
+src/components/ui/ServiceModal.tsx:                                        Напрям практики{romanIndex ? ` · ${romanIndex}` : ""}
+src/components/ui/ServiceModal.tsx:                                    aria-label="Закрити вікно"
+src/components/ui/ServiceModal.tsx:                                            {details.itemsTitle ?? "Що ми робимо:"}
+src/components/ui/ServiceModal.tsx:                                    { details?.btn ?? "Отримати консультацію →"}
+src/components/ui/ServiceModal.tsx:                                    Закрити
+src/components/ui/NavEffects.tsx:    // --- стиснення хедера (гістерезис: стискаємо після 8px, розкриваємо лише на 0) ---
+src/components/ui/NavEffects.tsx:    // spacer = висота розкритого хедера, міряємо лише коли він не стиснений
+src/components/ui/NavEffects.tsx:    // --- спалах секції після кліку ---
+src/components/ui/NavEffects.tsx:      void el.offsetWidth; // перезапуск анімації
+src/components/ui/SectionBackdrop.tsx:/** Декоративний фон секції на чистому CSS. Кожна секція отримує свій варіант, щоб сторінка не повторювалась. */
+src/components/ui/SectionBackdrop.tsx:        // 5 вертикальних ліній = 5 колонок послуг
+src/components/ui/Parallax.tsx:/** Зсуває декоративний фон повільніше за скрол (y > 0) або швидше (y < 0). */
+src/components/ui/HeroMotion.tsx:/** Вхідна анімація hero: елементи з data-hero з'являються по черзі. Початковий стан (opacity 0) задає CSS-клас .js, тож без блимання. */
+src/components/ui/HeroBackdrop.tsx: * Фон hero. Якщо передано image (шлях у /public), фото стоїть справа, а зліва затемнення під текст.
+src/components/ui/HeroBackdrop.tsx: * Промені, зерно й віньєтка — чистий CSS поверх (або замість фото, якщо його ще немає).
+src/components/ui/Logo.tsx:// Знак + текстовий вордмарк (текст лишається в HTML для SEO).
+src/components/ui/Logo.tsx:// group-data-[scrolled=true]/header — зменшується лише всередині стисненого хедера, у футері не діє.
+src/components/ui/CountUp.tsx:/** Лічильник: у HTML одразу кінцеве значення («500+»), при появі в екрані рахує від 0. */
+src/components/ui/Reveal.tsx: * Скролова анімація групи елементів. Контент є в HTML одразу (SEO/LCP), анімація стартує після гідрації.
+src/components/ui/Reveal.tsx: * data-reveal            — поява знизу по черзі (data-x="-50" — збоку)
+src/components/ui/Reveal.tsx: * data-line              — лінія «вимальовується» зліва направо
+src/components/ui/Reveal.tsx: * data-pop               — маркер з'являється з пружиною
+src/components/ui/Reveal.tsx: * data-zoom              — повільний наїзд (для фото)
+src/components/ui/Reveal.tsx:      // Викликаємо gsap лише якщо елементи є: інакше в консолі «GSAP target not found»
+src/components/sections/Steps.tsx:                        <p className="eyebrow">Чотири кроки</p>
+src/components/sections/Steps.tsx:                            Як ми <span className="text-gold">працюємо</span>
+src/components/sections/Steps.tsx:                        Зателефонувати
+src/components/sections/Hero.tsx:                    Юридична компанія Орден · Полтава — вся Україна
+src/components/sections/Hero.tsx:                    ЗАХИСТ ПРАВ. СТРАТЕГІЯ. РЕЗУЛЬТАТ. — наша{" "}
+src/components/sections/Hero.tsx:                        відповідальність
+src/components/sections/Hero.tsx:                        Команда адвокатів та юристів у військових,
+src/components/sections/Hero.tsx:                        кримінальних, адміністративних та цивільних справах.
+src/components/sections/Hero.tsx:                            Отримати консультацію
+src/components/sections/Hero.tsx:                            Офіс у Полтаві · консультуємо по всій Україні
+src/components/sections/Audience.tsx:                <p className="eyebrow">Приватним особам</p>
+src/components/sections/Audience.tsx:                    Кому ми <span className="text-gold">допомагаємо</span>
+src/components/sections/Contact.tsx:        ["Телефон", site.phone],
+src/components/sections/Contact.tsx:        ["Месенджери", "Telegram · Viber · WhatsApp"],
+src/components/sections/Contact.tsx:        ["Офіс", site.address],
+src/components/sections/Contact.tsx:        ["Графік", `${site.hours.split(" · ")[0]} · онлайн по Україні`],
+src/components/sections/Contact.tsx:                    <p className="eyebrow">Запис на консультацію</p>
+src/components/sections/Contact.tsx:                        Знайдемо рішення{" "}
+src/components/sections/Contact.tsx:                        <span className="text-gold">разом</span>
+src/components/sections/Contact.tsx:                        Адвокат профільного напрямку зв'яжеться з вами,
+src/components/sections/Contact.tsx:                        уточнить деталі та запропонує формат роботи.
+src/components/sections/Services.tsx:                <p className="eyebrow">Напрями практики</p>
+src/components/sections/Services.tsx:                    Юридичні <span className="text-gold">послуги</span>
+src/components/sections/Trust.tsx:                    Чому нам довіряють
+src/components/sections/Trust.tsx:                                    alt="Статуя Феміди з терезами — символ правосуддя"
+src/components/sections/ContactForm.tsx:                throw new Error(json.error ?? "Помилка відправки");
+src/components/sections/ContactForm.tsx:                err instanceof Error ? err.message : "Помилка відправки"
+src/components/sections/ContactForm.tsx:                Дякуємо! Адвокат зв'яжеться з вами найближчим часом.
+src/components/sections/ContactForm.tsx:                Заявка на консультацію
+src/components/sections/ContactForm.tsx:                    Ваше ім'я
+src/components/sections/ContactForm.tsx:                    placeholder="Ваше ім'я*"
+src/components/sections/ContactForm.tsx:                    Телефон
+src/components/sections/ContactForm.tsx:                    placeholder="Телефон*"
+src/components/sections/ContactForm.tsx:                    Опишіть ситуацію
+src/components/sections/ContactForm.tsx:                    placeholder="За бажанням, опишіть ситуацію"
+src/components/sections/ContactForm.tsx:                    Я погоджуюсь на обробку персональних даних відповідно до{" "}
+src/components/sections/ContactForm.tsx:                        політики конфіденційності
+src/components/sections/ContactForm.tsx:                {state === "sending" ? "Надсилаємо…" : "Надіслати заявку"}
+src/components/sections/Cases.tsx:                    <p className="eyebrow">Практика в цифрах і рішеннях</p>
+src/components/sections/Cases.tsx:                        Актуальні <span className="text-gold">кейси</span>
+src/components/sections/Cases.tsx:                    {/* Фото: /public/images/cases-image.jpg */}
+src/components/sections/Cases.tsx:                            ["500+", "успішних кейсів"],
+src/components/sections/Cases.tsx:                            ["98%", "позитивних рішень"],
+src/components/sections/Cases.tsx:                            ["15+", "років досвіду"],
+src/components/sections/Cases.tsx:                        Обговорити вашу справу
+src/components/sections/Reviews.tsx:                <p className="eyebrow">Відгуки клієнтів</p>
+src/components/sections/Reviews.tsx:                    Нам <span className="text-gold">довіряють</span> головне
+src/components/sections/Reviews.tsx:                                aria-label="Оцінка 5 з 5"
+src/components/sections/MapEmbed.tsx: * Google Maps без API-ключа.
+src/components/sections/MapEmbed.tsx: * Адрес задається в lib/content.ts (site.mapQuery або site.mapEmbedUrl).
+src/components/sections/MapEmbed.tsx:                    title={`Офіс ${site.name} на карті: ${site.address}`}
+src/components/sections/MapEmbed.tsx:                {/* Картка з адресою */}
+src/components/sections/MapEmbed.tsx:                    <p className="eyebrow">Наш офіс</p>
+src/components/sections/MapEmbed.tsx:                            Прокласти маршрут
+src/components/sections/MapEmbed.tsx:                            Google Карти
+src/components/layout/Footer.tsx:                    <p className="mt-6 max-w-sm leading-relaxed text-muted">Військово-юридична компанія. Беремося за складні справи і несемо за них відповідальність. Офіс у Полтаві — працюємо по всій Україні.</p>
+src/components/layout/Footer.tsx:                <nav aria-label="Навігація у футері">
+src/components/layout/Footer.tsx:                    <h2 className={col}>Навігація</h2>
+src/components/layout/Footer.tsx:                    <h2 className={col}>Послуги</h2>
+src/components/layout/Footer.tsx:                    <h2 className={col}>Контакти</h2>
+src/components/layout/Footer.tsx:                    <p className="mt-5">м. {site.city}</p>
+src/components/layout/Footer.tsx:                    <p className="text-muted">Онлайн-консультації по всій Україні</p>
+src/components/layout/Footer.tsx:                    <Button href="#contact" variant="ghost" className="mt-6">Записатися на консультацію</Button>
+src/components/layout/Footer.tsx:                    <p>© {new Date().getFullYear()} ORDEN — військово-юридична компанія. Всі права захищено.</p>
+src/components/layout/Footer.tsx:                    <p className="uppercase tracking-[0.16em]">Ваші дані захищені адвокатською таємницею</p>
+src/components/layout/Header.tsx:                {/* Верхня інформаційна смуга */}
+src/components/layout/Header.tsx:                        <span>Офіс у Полтаві · консультуємо по всій Україні</span>
+src/components/layout/Header.tsx:                        <a href="#top" aria-label={`${site.name} — на головну`}>
+src/components/layout/Header.tsx:                        <nav aria-label="Основна навігація" className="hidden lg:block">
+src/components/layout/Header.tsx:                                Отримати консультацію
+src/components/layout/Header.tsx:                                aria-label="Зателефонувати"
+src/components/layout/Header.tsx:                            {/* Мобільне меню */}
+src/components/layout/Header.tsx:                                    Меню
+src/components/layout/Header.tsx:                                            Консультація
+src/components/tags/CookieBanner.tsx:                    Ми використовуємо cookie для аналітики та реклами. Докладніше в <a href="/privacy" className="text-gold-300 underline underline-offset-4">політиці конфіденційності</a>.
+src/lib/schema.ts:    name: z.string().trim().min(2, "Вкажіть ім'я").max(80),
+src/lib/schema.ts:    phone: z.string().trim().regex(/^\+?[\d\s()-]{9,18}$/, "Невірний номер телефону"),
+src/lib/schema.ts:    website: z.string().max(0).optional(), // honeypot: має бути порожнім
+src/lib/schema.ts:    consent: z.literal("on", { message: "Потрібна згода на обробку даних" })
+src/lib/leads.ts:    `Нова заявка з сайту ORDEN\nІм'я: ${l.name}\nТелефон: ${l.phone}\nСитуація: ${l.message || "—"}\nЗгода на обробку даних: ${consentLine()}`;
+src/lib/content.ts:// Весь текст і конфіг тут. Контент-плейсхолдер: змінюється після погодження дизайну.
+src/lib/content.ts:    tagline: "Порядок працює на ваші результати",
+src/lib/content.ts:    city: "Полтава",
+src/lib/content.ts:    hours: "Пн–Пт · 9:00–19:00",
+src/lib/content.ts:    address: "м. Полтава",
+src/lib/content.ts:    mapQuery: "Полтава, Україна",
+src/lib/content.ts:    { href: "#top", label: "Головна" },
+src/lib/content.ts:    { href: "#services", label: "Послуги" },
+src/lib/content.ts:    { href: "#about", label: "Про компанію" },
+src/lib/content.ts:    { href: "#cases", label: "Кейси" },
+src/lib/content.ts:    { href: "#reviews", label: "Відгуки" },
+src/lib/content.ts:    { href: "#contact", label: "Контакти" },
+src/lib/content.ts:        title: "Приватним особам",
+src/lib/content.ts:        lead: "Захист у ситуаціях, де помилка коштує свободи, майна чи сім'ї.",
+src/lib/content.ts:        items: ["Правова оцінка ситуації та стратегія", "Військові питання: ТЦК, ВЛК, відстрочки", "Захист у кримінальних провадженнях", "Сімейні, спадкові та майнові спори"],
+src/lib/content.ts:        cta: "Описати ситуацію",
+src/lib/content.ts:    { title: "Звернення", text: "Телефонуйте або залишайте заявку — зв'яжемося того ж дня." },
+src/lib/content.ts:    { title: "Аналіз", text: "Вивчаємо документи, обставини та ризики." },
+src/lib/content.ts:    { title: "Стратегія", text: "Пропонуємо план дій, строки та вартість." },
+src/lib/content.ts:    { title: "Результат", text: "Ведемо справу до рішення і звітуємо на кожному етапі." },
+src/lib/content.ts:// ПЛЕЙСХОЛДЕР: замінити реальними справами (з дозволу клієнтів)
+src/lib/content.ts:    { area: "Військове право", date: "Жовтень 2026", title: "Скасування рішення ВЛК", result: "Визнано непридатним та призначено виплати" },
+src/lib/content.ts:    { area: "Адміністративне право", date: "Вересень 2026", title: "Закриття провадження за ст. 130 КУпАП", result: "Досягнуто повного закриття справи" },
+src/lib/content.ts:    { area: "Кримінальне право", date: "Вересень 2026", title: "Зміна запобіжного заходу", result: "Домоглися пом'якшення запобіжного заходу" },
+src/lib/content.ts:    { area: "Цивільне право", date: "Серпень 2026", title: "Стягнення боргу за договором позики", result: "Борг повернуто в повному обсязі" },
+src/lib/content.ts:    { value: "15+", label: "років практики" },
+src/lib/content.ts:    { value: "500+", label: "успішних справ" },
+src/lib/content.ts:    { value: "100%", label: "конфіденційність" },
+src/lib/content.ts:    { icon: "lock", title: "Конфіденційність", text: "Усе, що ви розповідаєте, захищено адвокатською таємницею." },
+src/lib/content.ts:    { icon: "pen", title: "Відповідальність", text: "Фіксуємо зобов'язання в договорі та звітуємо на кожному етапі." },
+src/lib/content.ts:    { icon: "target", title: "Індивідуальний підхід", text: "Стратегію будуємо під вашу ситуацію, а не за шаблоном." },
+src/lib/content.ts:    { icon: "shield", title: "Складні справи", text: "Беремося за нестандартні випадки, від яких відмовляються інші." },
+src/lib/content.ts:// ПЛЕЙСХОЛДЕР: без розмітки Review, поки немає реальних відгуків
+src/lib/content.ts:    { text: "Оскаржили рішення ВЛК за три тижні. Все чітко: стратегія, строки, результат. Дякую за спокій у найважчий момент.", name: "Приватний клієнт", meta: "Військове право · Полтава" },
+src/lib/content.ts:    { text: "Закрили справу за ст. 130 КУпАП повністю. Адвокат був на кожному засіданні, постійно на зв'язку.", name: "Марина Д.", meta: "Адміністративне право · онлайн" },
+src/lib/content.ts:    { text: "Допомогли повернути борг за договором позики. Пояснювали кожен крок і були на зв'язку до самого рішення суду.", name: "Приватний клієнт", meta: "Цивільне право · Дніпро" },
+src/lib/content.ts:// Фото для hero: поклади файл у /public/images і впиши шлях, напр. "/images/hero.jpg". null — лише CSS-фон.
+src/lib/content.ts:        title: "ВІЙСЬКОВЕ ПРАВО",
+src/lib/content.ts:        text: "ТЦК, ВЛК, відстрочки, мобілізація, служба, виплати",
+src/lib/content.ts:            lead: "ТЦК, ВЛК, мобілізація, відстрочки, проходження військової служби та соціальні гарантії військовослужбовців.",
+src/lib/content.ts:            itemsTitle: "Що ми робимо:",
+src/lib/content.ts:                "Кримінальні провадження щодо СЗЧ",
+src/lib/content.ts:                "оскарження висновків та рішень ВЛК",
+src/lib/content.ts:                "супровід проходження ВЛК",
+src/lib/content.ts:                "оскарження рішень ТЦК та СП",
+src/lib/content.ts:                "питання військового обліку",
+src/lib/content.ts:                "оформлення та підтвердження права на відстрочку",
+src/lib/content.ts:                "оскарження незаконної мобілізації",
+src/lib/content.ts:                "питання призову та військової служби",
+src/lib/content.ts:                "звільнення з військової служби за передбаченими законом підставами",
+src/lib/content.ts:                "виплати військовослужбовцям та членам їхніх сімей",
+src/lib/content.ts:                "встановлення факту поранення, захворювання, причинного зв’язку",
+src/lib/content.ts:                "оскарження бездіяльності командування",
+src/lib/content.ts:                "захист прав військовослужбовців під час проходження служби",
+src/lib/content.ts:                "адвокатські запити та представництво інтересів у державних органах і військових частинах",
+src/lib/content.ts:                "Виїзд до ТЦК"
+src/lib/content.ts:            btn: "ОЦІНИТИ МОЮ СИТУАЦІЮ",
+src/lib/content.ts:        title: "КРИМІНАЛЬНЕ ПРАВО",
+src/lib/content.ts:        text: "Захист на всіх стадіях кримінального провадження — від допиту до суду",
+src/lib/content.ts:            lead: "Захист прав та інтересів клієнта на всіх стадіях кримінального провадження — від перевірки та допиту до суду.",
+src/lib/content.ts:            itemsTitle: "Що ми робимо:",
+src/lib/content.ts:                "захист під час досудового розслідування",
+src/lib/content.ts:                "участь адвоката під час допитів та слідчих дій",
+src/lib/content.ts:                "захист підозрюваних та обвинувачених",
+src/lib/content.ts:                "підготовка заяв, клопотань та заперечень",
+src/lib/content.ts:                "оскарження незаконних рішень, дій та бездіяльності слідчого",
+src/lib/content.ts:                "питання запобіжних заходів",
+src/lib/content.ts:                "участь у судових засіданнях",
+src/lib/content.ts:                "побудова стратегії захисту",
+src/lib/content.ts:                "захист на стадії апеляції та касації",
+src/lib/content.ts:            btn: "ОТРИМАТИ ЗАХИСТ",
+src/lib/content.ts:        title: "АДМІНІСТРАТИВНЕ ПРАВО",
+src/lib/content.ts:        text: "Ст. 130 КУпАП, оскарження рішень органів влади, адміністративні спори",
+src/lib/content.ts:            lead: "Оскарження рішень органів влади, адміністративні правопорушення та захист прав громадян у відносинах із державою.",
+src/lib/content.ts:            itemsTitle: "Що ми робимо:",
+src/lib/content.ts:                "оскарження постанов та рішень органів державної влади",
+src/lib/content.ts:                "справи за ст. 130 КУпАП",
+src/lib/content.ts:                "оскарження протоколів про адміністративні правопорушення",
+src/lib/content.ts:                "захист у справах про адміністративні правопорушення",
+src/lib/content.ts:                "оскарження рішень та дій органів місцевого самоврядування",
+src/lib/content.ts:                "спори з державними органами",
+src/lib/content.ts:                "оскарження бездіяльності суб’єктів владних повноважень",
+src/lib/content.ts:                "підготовка адміністративних позовів",
+src/lib/content.ts:                "представництво в адміністративному суді",
+src/lib/content.ts:                "апеляційне та касаційне оскарження",
+src/lib/content.ts:            btn: "ОСКАРЖИТИ РІШЕННЯ",
+src/lib/content.ts:        title: "ЦИВІЛЬНЕ ПРАВО",
+src/lib/content.ts:        text: "Борги, договори, спадщина, майнові та сімейні спори",
+src/lib/content.ts:            lead: "Захист майнових та особистих прав у договірних, спадкових, сімейних та інших цивільно-правових спорах.",
+src/lib/content.ts:            itemsTitle: "Що ми робимо:",
+src/lib/content.ts:                "договірні спори",
+src/lib/content.ts:                "стягнення заборгованості",
+src/lib/content.ts:                "відшкодування матеріальної та моральної шкоди",
+src/lib/content.ts:                "спадкові спори",
+src/lib/content.ts:                "захист права власності",
+src/lib/content.ts:                "поділ майна",
+src/lib/content.ts:                "сімейні та майнові спори",
+src/lib/content.ts:                "аліменти",
+src/lib/content.ts:                "визначення місця проживання дитини",
+src/lib/content.ts:                "встановлення та оспорювання батьківства",
+src/lib/content.ts:                "представництво в судах",
+src/lib/content.ts:                "апеляційне та касаційне оскарження",
+src/lib/content.ts:            btn: "ОБГОВОРИТИ СПРАВУ",
+src/lib/leadMessageHtml.ts:const POLICY = "політика від 24.11.2026"; // обновляйте, когда меняете текст политики
+src/lib/leadMessageHtml.ts:export const consentLine = () => `так · ${kyivTime()} (Київ) · ${POLICY}`;
+src/lib/leadMessageHtml.ts:// 0501234567 / +380 50 123 45 67 → 380501234567 (для ссылок wa.me и t.me)
