@@ -9,22 +9,22 @@ import Script from "next/script";
 const cormorant = Cormorant_Garamond({ subsets: ["cyrillic", "latin"], weight: ["400", "500", "600"], variable: "--font-cormorant", display: "swap" });
 const manrope = Manrope({ subsets: ["cyrillic", "latin"], variable: "--font-manrope", display: "swap" });
 
-// Демо на Vercel не індексується, поки замовник не погодив. Після погодження: NEXT_PUBLIC_INDEXABLE=true
+// Demo on Vercel is not indexed until the client approves. After approval: NEXT_PUBLIC_INDEXABLE=true
 const indexable = process.env.NEXT_PUBLIC_INDEXABLE === "true";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name} — юридична компанія в Полтаві`, template: `%s | ${site.name}` },
-  description: "Юристи й адвокати для захисту ваших прав: військове, кримінальне, адміністративне та цивільне право. Офіс у Полтаві, консультуємо по всій Україні.",
+  title: { default: `${site.name} — Law Firm in Poltava`, template: `%s | ${site.name}` },
+  description: "Lawyers and attorneys to protect your rights: military, criminal, administrative, and civil law. Office in Poltava, consulting throughout Ukraine.",
   alternates: { canonical: "/" },
-  openGraph: { type: "website", locale: "uk_UA", siteName: site.name, url: "/" },
+  openGraph: { type: "website", locale: "en_US", siteName: site.name, url: "/" },
   robots: indexable ? { index: true, follow: true } : { index: false, follow: false },
 };
 export const viewport: Viewport = { themeColor: "#050505" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-      <html lang="uk" className={`${cormorant.variable} ${manrope.variable}`} data-scroll-behavior="smooth" suppressHydrationWarning>
+      <html lang="en" className={`${cormorant.variable} ${manrope.variable}`} data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
           <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
       </head>

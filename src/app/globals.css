@@ -9,7 +9,7 @@
   --color-gold-500: #c9a96a;
   --color-gold-700: #b8935a;
   --color-paper: #f4efe6;
-  /* контраст на ink-950 ≈ 9:1 (WCAG AAA) */
+  /* contrast on ink-950 ≈ 9:1 (WCAG AAA) */
   --color-muted: #b9b9bf;
   --font-display: var(--font-cormorant), Georgia, serif;
   --font-sans: var(--font-manrope), system-ui, sans-serif;
@@ -49,23 +49,23 @@
 @keyframes shimmer { from { opacity: 0.65; } to { opacity: 1; } }
 .light-shimmer { animation: shimmer 9s ease-in-out infinite alternate; }
 
-/* Кнопка: блиск при наведенні */
+/* Button: shimmer on hover */
 .btn-shine { position: relative; overflow: hidden; }
 .btn-shine::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / 0.5) 50%, transparent 70%); transform: translateX(-120%); transition: transform 0.7s ease; }
 .btn-shine:hover::after { transform: translateX(120%); }
 
-/* Hero: початковий стан для GSAP без блимання. Клас .js ставить скрипт у <head>;
-   fallback через 3с показує контент, навіть якщо JS не відпрацював. */
+/* Hero: initial state for GSAP without flickering. The .js class is set by the script in <head>;
+   fallback after 3s shows content even if JS didn't execute. */
 @keyframes heroFallback { to { opacity: 1; visibility: visible; } }
 @media (prefers-reduced-motion: no-preference) {
   .js [data-hero] { opacity: 0; animation: heroFallback 0s linear 3s forwards; }
 }
 
-/* Фото hero: повільний наїзд */
+/* Hero photo: slow zoom in */
 @keyframes heroZoom { from { transform: scale(1.08); } to { transform: scale(1); } }
 .hero-zoom { animation: heroZoom 18s ease-out forwards; }
 
-/* Спалах секції після вибору в меню */
+/* Section flash after menu selection */
 @keyframes sectionFlash {
   0%   { box-shadow: inset 0 0 0 0 rgb(201 169 106 / 0), inset 0 0 0 0 rgb(201 169 106 / 0); }
   25%  { box-shadow: inset 0 3px 0 0 rgb(230 213 161 / 0.95), inset 0 0 140px 0 rgb(201 169 106 / 0.16); }
