@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import type { ServiceItem } from "@/types/types";
+import Link from "next/link";
 
 interface ServiceModalProps {
     service: ServiceItem;
@@ -38,7 +39,7 @@ export function ServiceModal({ service, romanIndex }: ServiceModalProps) {
                 onClick={() => setOpen(true)}
                 className="mt-2 cursor-pointer text-left text-xs uppercase tracking-[0.18em] text-gold-500 group-hover:text-gold-300 sm:order-3 sm:mt-4 sm:text-sm after:absolute after:inset-0"
             >
-                Details<span className="sr-only"> about {service.title.toLowerCase()}</span>
+                Детальніше<span className="sr-only"> про {service.title.toLowerCase()}</span>
             </button>
 
             {open &&
@@ -58,7 +59,7 @@ export function ServiceModal({ service, romanIndex }: ServiceModalProps) {
                             <div className="flex items-start justify-between gap-4 border-b border-line p-6 sm:p-8">
                                 <div>
                                     <p className="eyebrow">
-                                        Practice Area{romanIndex ? ` · ${romanIndex}` : ""}
+                                        Напрям практики{romanIndex ? ` · ${romanIndex}` : ""}
                                     </p>
                                     <h3
                                         id="service-modal-title"
@@ -71,7 +72,7 @@ export function ServiceModal({ service, romanIndex }: ServiceModalProps) {
                                 <button
                                     type="button"
                                     onClick={() => setOpen(false)}
-                                    aria-label="Close window"
+                                    aria-label="Закрити вікно"
                                     className="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center border border-line text-muted transition-colors hover:border-gold-500 hover:text-gold-300"
                                 >
                                     <svg
@@ -95,7 +96,7 @@ export function ServiceModal({ service, romanIndex }: ServiceModalProps) {
                                 {details && details.items.length > 0 && (
                                     <div className="mt-6 border-t border-line pt-6">
                                         <h4 className="text-xs uppercase tracking-[0.18em] text-gold-300">
-                                            {details.itemsTitle ?? "What we do:"}
+                                            {details.itemsTitle ?? "Що ми робимо:"}
                                         </h4>
                                         <ul className="mt-4 space-y-2.5 text-sm leading-relaxed sm:text-base">
                                             {details.items.map((item) => (
@@ -124,14 +125,20 @@ export function ServiceModal({ service, romanIndex }: ServiceModalProps) {
                                     onClick={() => setOpen(false)}
                                     className="text-xs uppercase tracking-[0.18em] text-gold-300 transition-colors hover:text-gold sm:text-sm"
                                 >
-                                    { details?.btn ?? "Get consultation →"}
+                                    { details?.btn ?? "Отримати консультацію →"}
                                 </a>
+                                <Link
+                                    href={`/poslugy/${service.slug}`}
+                                    className="inline-flex items-center justify-center border border-gold-500/70 px-7 py-4 text-sm font-semibold uppercase tracking-[0.16em] text-gold-300 transition hover:bg-gold-500/10"
+                                >
+                                    Докладніше на сторінці
+                                </Link>
                                 <button
                                     type="button"
                                     onClick={() => setOpen(false)}
                                     className="cursor-pointer text-xs uppercase tracking-[0.18em] text-muted transition-colors hover:text-gold-300"
                                 >
-                                    Close
+                                    Закрити
                                 </button>
                             </div>
                         </div>

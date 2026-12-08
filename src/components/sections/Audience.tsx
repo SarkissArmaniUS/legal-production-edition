@@ -8,8 +8,8 @@ export function Audience() {
         <section id="about" className="relative overflow-hidden border-y border-line py-16 sm:py-24">
             <SectionBackdrop variant="glowLeft" />
             <div className="relative mx-auto max-w-7xl px-6">
-                <p className="eyebrow">Individuals</p>
-                <h2 className="mt-4 font-display text-4xl uppercase sm:text-6xl">Who we <span className="text-gold">help</span></h2>
+                <p className="eyebrow">Приватним особам</p>
+                <h2 className="mt-4 font-display text-4xl uppercase sm:text-6xl">Кому ми <span className="text-gold">допомагаємо</span></h2>
                 <Reveal className="mt-10 border-t border-line sm:mt-14">
                     {audience.map((a, i) => (
                         <article key={a.title} data-reveal className="grid gap-x-16 gap-y-8 border-b border-line py-10 lg:grid-cols-2">
@@ -27,9 +27,13 @@ export function Audience() {
                                     </li>
                                 ))}
                             </ol>
-                            <div className="lg:col-start-1 lg:row-start-2 lg:self-end">
+                            <div className="flex flex-wrap gap-3 lg:col-start-1 lg:row-start-2 lg:self-end">
                                 <Button href="#contact">{a.cta}</Button>
+                                {false && <Button href="/komanda" variant="ghost">Детальніше про команду</Button>}
                             </div>
+                            {/*<div className="lg:col-start-1 lg:row-start-2 lg:self-end">*/}
+                            {/*    <Button href="#contact">{a.cta}</Button>*/}
+                            {/*</div>*/}
                         </article>
                     ))}
                 </Reveal>
