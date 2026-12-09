@@ -1,15 +1,15 @@
 import { ServiceItem, TeamMember } from "@/types/types";
 
-// Весь текст і конфіг тут. Контент-плейсхолдер: змінюється після погодження дизайну.
+// All text and config here. Content placeholder: changes after design approval.
 export const site = {
     name: "ORDEN Law Group",
-    tagline: "Порядок працює на ваші результати",
+    tagline: "Order works for your results",
     phone: "+38 075 919 7853",
     phoneHref: "tel:+380759197853",
-    city: "Полтава",
-    hours: "Пн–Пт · 9:00–19:00",
-    address: "м. Полтава",
-    mapQuery: "Полтава, Україна",
+    city: "Poltava",
+    hours: "Mon–Fri · 9:00–19:00",
+    address: "Poltava",
+    mapQuery: "Poltava, Ukraine",
     mapEmbedUrl: null as string | null,
     url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
     telegram: "https://t.me/+380759197853",
@@ -18,71 +18,71 @@ export const site = {
 };
 
 export const nav = [
-    { href: "#top", label: "Головна" },
-    { href: "#services", label: "Послуги" },
-    { href: "#about", label: "Про компанію" },
-    { href: "#cases", label: "Кейси" },
-    { href: "#reviews", label: "Відгуки" },
-    { href: "#contact", label: "Контакти" },
+    { href: "#top", label: "Home" },
+    { href: "#services", label: "Services" },
+    { href: "#about", label: "About us" },
+    { href: "#cases", label: "Cases" },
+    { href: "#reviews", label: "Reviews" },
+    { href: "#contact", label: "Contacts" },
 ];
 
 export const roman = ["I", "II", "III", "IV", "V"];
 
 export const audience = [
     {
-        title: "Приватним особам",
-        lead: "Захист у ситуаціях, де помилка коштує свободи, майна чи сім'ї.",
-        items: ["Правова оцінка ситуації та стратегія", "Військові питання: ТЦК, ВЛК, відстрочки", "Захист у кримінальних провадженнях", "Сімейні, спадкові та майнові спори"],
-        cta: "Описати ситуацію",
+        title: "For Individuals",
+        lead: "Protection in situations where an error costs freedom, property, or family.",
+        items: ["Legal assessment of the situation and strategy", "Military issues: TCC, VLC, deferments", "Defense in criminal proceedings", "Family, inheritance, and property disputes"],
+        cta: "Describe the situation",
     }
 ];
 
-// ПЛЕЙСХОЛДЕР: замінити реальними даними й фото після погодження з юристами
+// PLACEHOLDER: replace with real data and photos after agreement with lawyers
 export const teamIntro =
-    "Команда адвокатів і юристів, які ведуть справи від першої консультації до рішення та звітують клієнту на кожному етапі.";
+    "A team of advocates and lawyers who handle cases from the first consultation to the decision and report to the client at every stage.";
 
 export const team: TeamMember[] = [
-    { name: "Ім'я Прізвище", role: "Адвокат, керуючий партнер", practice: ["Військове право", "Кримінальне право"], experience: "10+ років практики", bio: "Короткий опис досвіду та підходу до справ. Замінити реальними даними." },
-    { name: "Ім'я Прізвище", role: "Адвокат", practice: ["Адміністративне право"], experience: "8+ років практики", bio: "Короткий опис досвіду та підходу до справ. Замінити реальними даними." },
-    { name: "Ім'я Прізвище", role: "Юрист", practice: ["Цивільне право"], experience: "5+ років практики", bio: "Короткий опис досвіду та підходу до справ. Замінити реальними даними." },
+    { name: "Firstname Lastname", role: "Advocate, managing partner", practice: ["Military law", "Criminal law"], experience: "10+ years of practice", bio: "Brief description of experience and approach to cases. Replace with real data." },
+    { name: "Firstname Lastname", role: "Advocate", practice: ["Administrative law"], experience: "8+ years of practice", bio: "Brief description of experience and approach to cases. Replace with real data." },
+    { name: "Firstname Lastname", role: "Lawyer", practice: ["Civil law"], experience: "5+ years of practice", bio: "Brief description of experience and approach to cases. Replace with real data." },
 ];
 
 export const steps = [
-    { title: "Звернення", text: "Телефонуйте або залишайте заявку — зв'яжемося того ж дня." },
-    { title: "Аналіз", text: "Вивчаємо документи, обставини та ризики." },
-    { title: "Стратегія", text: "Пропонуємо план дій, строки та вартість." },
-    { title: "Результат", text: "Ведемо справу до рішення і звітуємо на кожному етапі." },
+    { title: "Contact", text: "Call or leave a request — we will contact you on the same day." },
+    { title: "Analysis", text: "We study documents, circumstances, and risks." },
+    { title: "Strategy", text: "We offer an action plan, terms, and cost." },
+    { title: "Result", text: "We lead the case to a decision and report at every stage." },
 ];
 
-// ПЛЕЙСХОЛДЕР: замінити реальними справами (з дозволу клієнтів)
+// PLACEHOLDER: replace with real cases (with client permission)
 export const cases = [
-    { area: "Військове право", date: "Жовтень 2026", title: "Скасування рішення ВЛК", result: "Визнано непридатним та призначено виплати" },
-    { area: "Адміністративне право", date: "Вересень 2026", title: "Закриття провадження за ст. 130 КУпАП", result: "Досягнуто повного закриття справи" },
-    { area: "Кримінальне право", date: "Вересень 2026", title: "Зміна запобіжного заходу", result: "Домоглися пом'якшення запобіжного заходу" },
-    { area: "Цивільне право", date: "Серпень 2026", title: "Стягнення боргу за договором позики", result: "Борг повернуто в повному обсязі" },
+    { area: "Military law", date: "October 2026", title: "Cancellation of the VLC decision", result: "Declared unfit and payments assigned" },
+    { area: "Administrative law", date: "September 2026", title: "Closing proceedings under Art. 130 of the CCAO", result: "Full dismissal of the case achieved" },
+    { area: "Criminal law", date: "September 2026", title: "Change of preventive measure", result: "Achieved mitigation of the preventive measure" },
+    { area: "Civil law", date: "August 2026", title: "Debt recovery under a loan agreement", result: "Debt returned in full" },
 ];
 
 export const stats = [
-    { value: "15+", label: "років практики" },
-    { value: "500+", label: "успішних справ" },
-    { value: "100%", label: "конфіденційність" },
+    { value: "15+", label: "years of practice" },
+    { value: "500+", label: "successful cases" },
+    { value: "100%", label: "confidentiality" },
 ];
 
 export const trust = [
-    { icon: "lock", title: "Конфіденційність", text: "Усе, що ви розповідаєте, захищено адвокатською таємницею." },
-    { icon: "pen", title: "Відповідальність", text: "Фіксуємо зобов'язання в договорі та звітуємо на кожному етапі." },
-    { icon: "target", title: "Індивідуальний підхід", text: "Стратегію будуємо під вашу ситуацію, а не за шаблоном." },
-    { icon: "shield", title: "Складні справи", text: "Беремося за нестандартні випадки, від яких відмовляються інші." },
+    { icon: "lock", title: "Confidentiality", text: "Everything you tell is protected by attorney-client privilege." },
+    { icon: "pen", title: "Responsibility", text: "We fix obligations in the contract and report at every stage." },
+    { icon: "target", title: "Individual approach", text: "We build the strategy for your situation, not according to a template." },
+    { icon: "shield", title: "Complex cases", text: "We take on non-standard cases that others refuse." },
 ] as const;
 
-// ПЛЕЙСХОЛДЕР: без розмітки Review, поки немає реальних відгуків
+// PLACEHOLDER: no Review markup until there are real reviews
 export const reviews = [
-    { text: "Оскаржили рішення ВЛК за три тижні. Все чітко: стратегія, строки, результат. Дякую за спокій у найважчий момент.", name: "Приватний клієнт", meta: "Військове право · Полтава" },
-    { text: "Закрили справу за ст. 130 КУпАП повністю. Адвокат був на кожному засіданні, постійно на зв'язку.", name: "Марина Д.", meta: "Адміністративне право · онлайн" },
-    { text: "Допомогли повернути борг за договором позики. Пояснювали кожен крок і були на зв'язку до самого рішення суду.", name: "Приватний клієнт", meta: "Цивільне право · Дніпро" },
+    { text: "Appealed the VLC decision in three weeks. Everything is clear: strategy, terms, result. Thank you for peace of mind at the most difficult moment.", name: "Private client", meta: "Military law · Poltava" },
+    { text: "Closed the case under Art. 130 of the CCAO completely. The lawyer was at every meeting, constantly in touch.", name: "Maryna D.", meta: "Administrative law · online" },
+    { text: "Helped to return the debt under the loan agreement. Explained every step and were in touch until the court's decision.", name: "Private client", meta: "Civil law · Dnipro" },
 ];
 
-// Фото для hero: поклади файл у /public/images і впиши шлях, напр. "/images/hero.jpg". null — лише CSS-фон.
+// Photo for hero: put the file in /public/images and enter the path, e.g. "/images/hero.jpg". null — CSS-background only.
 export const media = { hero: "/hero.webp" as string | null };
 // export const media = { hero: null as string | null };
 
@@ -91,105 +91,105 @@ export const media = { hero: "/hero.webp" as string | null };
 // Services with description and types
 export const services: ServiceItem[] = [
     {
-        title: "ВІЙСЬКОВЕ ПРАВО",
-        text: "ТЦК, ВЛК, відстрочки, мобілізація, служба, виплати",
-        slug: "viyskove-pravo",
-        seoTitle: "Адвокат з військового права в Полтаві",
-        seoDescription: "Оскарження рішень ВЛК і ТЦК, відстрочки, мобілізація, виплати військовослужбовцям. Консультація адвоката в Полтаві та онлайн по всій Україні.",
+        title: "MILITARY LAW",
+        text: "TCC, VLC, deferments, mobilization, service, payments",
+        slug: "military-law",
+        seoTitle: "Military law advocate in Poltava",
+        seoDescription: "Appealing VLC and TCC decisions, deferments, mobilization, payments to military personnel. Consultation of an advocate in Poltava and online throughout Ukraine.",
         details: {
-            lead: "ТЦК, ВЛК, мобілізація, відстрочки, проходження військової служби та соціальні гарантії військовослужбовців.",
-            itemsTitle: "Що ми робимо:",
+            lead: "TCC, VLC, mobilization, deferments, military service, and social guarantees for military personnel.",
+            itemsTitle: "What we do:",
             items: [
-                "Кримінальні провадження щодо СЗЧ",
-                "оскарження висновків та рішень ВЛК",
-                "супровід проходження ВЛК",
-                "оскарження рішень ТЦК та СП",
-                "питання військового обліку",
-                "оформлення та підтвердження права на відстрочку",
-                "оскарження незаконної мобілізації",
-                "питання призову та військової служби",
-                "звільнення з військової служби за передбаченими законом підставами",
-                "виплати військовослужбовцям та членам їхніх сімей",
-                "встановлення факту поранення, захворювання, причинного зв’язку",
-                "оскарження бездіяльності командування",
-                "захист прав військовослужбовців під час проходження служби",
-                "адвокатські запити та представництво інтересів у державних органах і військових частинах",
-                "Виїзд до ТЦК"
+                "Criminal proceedings regarding AWOL",
+                "appealing VLC findings and decisions",
+                "support of VLC passing",
+                "appealing TCC and SS decisions",
+                "military registration issues",
+                "obtaining and confirming the right to deferment",
+                "appealing illegal mobilization",
+                "conscription and military service issues",
+                "discharge from military service on the grounds provided by law",
+                "payments to military personnel and their family members",
+                "establishing the fact of injury, disease, causal relationship",
+                "appealing the command's inaction",
+                "protection of the rights of military personnel during service",
+                "advocate's requests and representation of interests in state bodies and military units",
+                "Visit to TCC"
             ],
-            btn: "ОЦІНИТИ МОЮ СИТУАЦІЮ",
+            btn: "EVALUATE MY SITUATION",
         },
     },
     {
-        title: "КРИМІНАЛЬНЕ ПРАВО",
-        text: "Захист на всіх стадіях кримінального провадження — від допиту до суду",
-        slug: "kryminalne-pravo",
-        seoTitle: "Кримінальний адвокат у Полтаві",
-        seoDescription: "Захист на всіх стадіях кримінального провадження: від допиту до суду. Консультація адвоката в Полтаві та онлайн.",
+        title: "CRIMINAL LAW",
+        text: "Defense at all stages of criminal proceedings — from interrogation to court",
+        slug: "criminal-law",
+        seoTitle: "Criminal advocate in Poltava",
+        seoDescription: "Defense at all stages of criminal proceedings: from interrogation to court. Consultation of an advocate in Poltava and online.",
         details: {
-            lead: "Захист прав та інтересів клієнта на всіх стадіях кримінального провадження — від перевірки та допиту до суду.",
-            itemsTitle: "Що ми робимо:",
+            lead: "Protection of the rights and interests of the client at all stages of criminal proceedings — from inspection and interrogation to court.",
+            itemsTitle: "What we do:",
             items: [
-                "захист під час досудового розслідування",
-                "участь адвоката під час допитів та слідчих дій",
-                "захист підозрюваних та обвинувачених",
-                "підготовка заяв, клопотань та заперечень",
-                "оскарження незаконних рішень, дій та бездіяльності слідчого",
-                "питання запобіжних заходів",
-                "участь у судових засіданнях",
-                "побудова стратегії захисту",
-                "захист на стадії апеляції та касації",
+                "defense during pre-trial investigation",
+                "advocate's participation during interrogations and investigative actions",
+                "defense of suspects and accused",
+                "preparation of applications, motions, and objections",
+                "appealing illegal decisions, actions, and inaction of the investigator",
+                "preventive measures issues",
+                "participation in court hearings",
+                "building a defense strategy",
+                "defense at the stage of appeal and cassation",
             ],
-            btn: "ОТРИМАТИ ЗАХИСТ",
+            btn: "GET PROTECTION",
         },
     },
     {
-        title: "АДМІНІСТРАТИВНЕ ПРАВО",
-        text: "Ст. 130 КУпАП, оскарження рішень органів влади, адміністративні спори",
-        slug: "administratyvne-pravo",
-        seoTitle: "Адміністративний адвокат у Полтаві",
-        seoDescription: "Справи за ст. 130 КУпАП, оскарження рішень органів влади, адміністративні спори. Консультація адвоката в Полтаві та онлайн.",
+        title: "ADMINISTRATIVE LAW",
+        text: "Art. 130 of the CCAO, appealing decisions of authorities, administrative disputes",
+        slug: "administrative-law",
+        seoTitle: "Administrative advocate in Poltava",
+        seoDescription: "Cases under Art. 130 of the CCAO, appealing decisions of authorities, administrative disputes. Consultation of an advocate in Poltava and online.",
         details: {
-            lead: "Оскарження рішень органів влади, адміністративні правопорушення та захист прав громадян у відносинах із державою.",
-            itemsTitle: "Що ми робимо:",
+            lead: "Appealing decisions of authorities, administrative offenses, and protection of citizens' rights in relations with the state.",
+            itemsTitle: "What we do:",
             items: [
-                "оскарження постанов та рішень органів державної влади",
-                "справи за ст. 130 КУпАП",
-                "оскарження протоколів про адміністративні правопорушення",
-                "захист у справах про адміністративні правопорушення",
-                "оскарження рішень та дій органів місцевого самоврядування",
-                "спори з державними органами",
-                "оскарження бездіяльності суб’єктів владних повноважень",
-                "підготовка адміністративних позовів",
-                "представництво в адміністративному суді",
-                "апеляційне та касаційне оскарження",
+                "appealing resolutions and decisions of state authorities",
+                "cases under Art. 130 of the CCAO",
+                "appealing protocols on administrative offenses",
+                "defense in cases of administrative offenses",
+                "appealing decisions and actions of local self-government bodies",
+                "disputes with state bodies",
+                "appealing the inaction of subjects of power",
+                "preparation of administrative lawsuits",
+                "representation in administrative court",
+                "appellate and cassation appeal",
             ],
-            btn: "ОСКАРЖИТИ РІШЕННЯ",
+            btn: "APPEAL THE DECISION",
         },
     },
     {
-        title: "ЦИВІЛЬНЕ ПРАВО",
-        text: "Борги, договори, спадщина, майнові та сімейні спори",
-        slug: "tsyvilne-pravo",
-        seoTitle: "Цивільний адвокат у Полтаві",
-        seoDescription: "Договірні спори, стягнення боргів, спадщина, сімейні та майнові спори. Консультація адвоката в Полтаві та онлайн.",
+        title: "CIVIL LAW",
+        text: "Debts, contracts, inheritance, property and family disputes",
+        slug: "civil-law",
+        seoTitle: "Civil advocate in Poltava",
+        seoDescription: "Contractual disputes, debt recovery, inheritance, family and property disputes. Consultation of an advocate in Poltava and online.",
         details: {
-            lead: "Захист майнових та особистих прав у договірних, спадкових, сімейних та інших цивільно-правових спорах.",
-            itemsTitle: "Що ми робимо:",
+            lead: "Protection of property and personal rights in contractual, inheritance, family, and other civil law disputes.",
+            itemsTitle: "What we do:",
             items: [
-                "договірні спори",
-                "стягнення заборгованості",
-                "відшкодування матеріальної та моральної шкоди",
-                "спадкові спори",
-                "захист права власності",
-                "поділ майна",
-                "сімейні та майнові спори",
-                "аліменти",
-                "визначення місця проживання дитини",
-                "встановлення та оспорювання батьківства",
-                "представництво в судах",
-                "апеляційне та касаційне оскарження",
+                "contractual disputes",
+                "debt recovery",
+                "compensation for material and moral damage",
+                "inheritance disputes",
+                "protection of property rights",
+                "division of property",
+                "family and property disputes",
+                "alimony",
+                "determination of the child's place of residence",
+                "establishment and contestation of paternity",
+                "representation in courts",
+                "appellate and cassation appeal",
             ],
-            btn: "ОБГОВОРИТИ СПРАВУ",
+            btn: "DISCUSS THE CASE",
         },
     },
 ];
