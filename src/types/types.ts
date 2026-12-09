@@ -1,26 +1,23 @@
-// Services content types
-export interface ServiceDetails {
-    lead: string;
-    itemsTitle?: string;
-    items: string[];
-    note?: string;
-    btn?: string;
-}
-
 export interface ServiceItem {
     title: string;
     text: string;
-    details: ServiceDetails;
     slug: string;
     seoTitle?: string;
     seoDescription?: string;
+    details: {
+        lead: string;
+        itemsTitle?: string;
+        items: string[];
+        btn?: string;
+        note?: string;
+    };
 }
 
-export type TeamMember = {
+export interface TeamMember {
     name: string;
     role: string;
     practice: string[];
     experience: string;
     bio: string;
-    photo?: string; // например "/team/ivan.jpg"; без него показывается заглушка
-};
+    photo?: string; // e.g., "/team/ivan.jpg"; without it, a placeholder is shown
+}

@@ -15,13 +15,16 @@ export function generateStaticParams() {
 }
 
 type Props = { params: Promise<{ slug: string }> };
+
 const find = (slug: string) => services.find((s) => s.slug === slug);
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const s = find((await params).slug);
     if (!s) return {};
+
     const title = s.seoTitle ?? s.title;
     const description = s.seoDescription ?? s.details.lead;
+
     return {
         title,
         description,
@@ -49,7 +52,7 @@ export default async function ServicePage({ params }: Props) {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Головна", item: site.url },
+                { "@type": "ListItem", position: 1, name: "Home", item: site.url },
                 { "@type": "ListItem", position: 2, name: s.seoTitle ?? s.title, item: url },
             ],
         },
@@ -61,9 +64,10 @@ export default async function ServicePage({ params }: Props) {
             <Header base="/" />
             <main id="top">
                 <article className="mx-auto max-w-4xl px-6 py-16 sm:py-24">
-                    <nav aria-label="Навігація" className="text-sm text-muted">
-                        <Link href="/" className="hover:text-gold-300">Головна</Link> <span aria-hidden="true">/</span> <span>{s.seoTitle ?? s.title}</span>
+                    <nav aria-label="Navigation" className="text-sm text-muted">
+                        <Link href="/" className="hover:text-gold-300">Home</Link> <span aria-hidden="true">/</span> <span>{s.seoTitle ?? s.title}</span>
                     </nav>
+
                     <h1 className="mt-6 font-display text-4xl uppercase sm:text-6xl">{s.title}</h1>
                     <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{s.details.lead}</p>
 
@@ -73,9 +77,10 @@ export default async function ServicePage({ params }: Props) {
                             <li key={it} className="border-b border-line py-4 first-letter:uppercase">{it}</li>
                         ))}
                     </ul>
+
                     <Button href="#contact" className="mt-10">{s.details.btn}</Button>
 
-                    <h2 className="mt-16 font-display text-2xl">Інші напрями</h2>
+                    <h2 className="mt-16 font-display text-2xl">Other areas</h2>
                     <ul className="mt-4 flex flex-wrap gap-3">
                         {services.filter((x) => x.slug !== s.slug).map((x) => (
                             <li key={x.slug}>
@@ -84,6 +89,7 @@ export default async function ServicePage({ params }: Props) {
                         ))}
                     </ul>
                 </article>
+
                 <Contact />
             </main>
             <Footer base="/" />

@@ -9,10 +9,10 @@ import { TeamPhoto } from "@/components/ui/TeamPhoto";
 import { services, site, team, teamIntro, trust } from "@/lib/content";
 
 export const metadata: Metadata = {
-    title: "Наша команда",
-    description: `Команда адвокатів і юристів ${site.name}: досвід, напрями практики, підхід до роботи.`,
+    title: "Our Team",
+    description: `Team of advocates and lawyers ${site.name}: experience, practice areas, approach to work.`,
     alternates: { canonical: "/komanda" },
-    robots: { index: false, follow: false }, // прибрати, коли з'являться реальні дані й фото
+    robots: { index: false, follow: false }, // remove when real data and photos appear
 };
 
 export default function TeamPage() {
@@ -21,8 +21,8 @@ export default function TeamPage() {
             <Header base="/" />
             <main id="top">
                 <section className="mx-auto max-w-7xl px-6 py-16 sm:py-24">
-                    <p className="eyebrow">Про компанію</p>
-                    <h1 className="mt-4 font-display text-4xl uppercase sm:text-6xl">Наша <span className="text-gold">команда</span></h1>
+                    <p className="eyebrow">About the company</p>
+                    <h1 className="mt-4 font-display text-4xl uppercase sm:text-6xl">Our <span className="text-gold">team</span></h1>
                     <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">{teamIntro}</p>
 
                     <ul className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
@@ -45,7 +45,7 @@ export default function TeamPage() {
 
                 <section className="border-y border-line bg-ink-900 py-16 sm:py-20">
                     <div className="mx-auto max-w-7xl px-6">
-                        <h2 className="font-display text-3xl uppercase sm:text-4xl">Принципи <span className="text-gold">роботи</span></h2>
+                        <h2 className="font-display text-3xl uppercase sm:text-4xl">Work <span className="text-gold">principles</span></h2>
                         <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
                             {trust.map((t) => (
                                 <li key={t.title}>
@@ -58,7 +58,7 @@ export default function TeamPage() {
                 </section>
 
                 <section className="mx-auto max-w-7xl px-6 py-16 sm:py-20">
-                    <h2 className="font-display text-3xl uppercase sm:text-4xl">Напрями <span className="text-gold">практики</span></h2>
+                    <h2 className="font-display text-3xl uppercase sm:text-4xl">Practice <span className="text-gold">areas</span></h2>
                     <ul className="mt-8 flex flex-wrap gap-3">
                         {services.map((s) => (
                             <li key={s.slug}>
@@ -66,7 +66,7 @@ export default function TeamPage() {
                             </li>
                         ))}
                     </ul>
-                    <Button href="#contact" className="mt-10">Отримати консультацію</Button>
+                    <Button href="#contact" className="mt-10">Get a consultation</Button>
                 </section>
 
                 <Contact />

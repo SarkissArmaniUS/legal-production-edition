@@ -8,8 +8,9 @@ export function Services() {
         <section id="services" className="relative overflow-hidden bg-ink-900 py-16 sm:py-24">
             <SectionBackdrop variant="grid" />
             <div className="relative mx-auto max-w-7xl px-6">
-                <p className="eyebrow">Напрями практики</p>
-                <h2 className="mt-4 font-display text-4xl uppercase sm:text-6xl">Юридичні <span className="text-gold">послуги</span></h2>
+                <p className="eyebrow">Practice Areas</p>
+                <h2 className="mt-4 font-display text-4xl uppercase sm:text-6xl">Legal <span className="text-gold">services</span></h2>
+
                 <Reveal as="ul" className="mt-10 grid border border-line sm:mt-14 sm:grid-cols-2 lg:grid-cols-4">
                     {services.map((s, i) => (
                         <li key={s.slug} data-reveal className="group relative grid grid-cols-[3.25rem_1fr] gap-x-3 border-b border-line p-5 transition-colors hover:bg-ink-800 sm:flex sm:flex-col sm:gap-0 sm:p-8 lg:border-b-0 lg:border-r lg:last:border-r-0">

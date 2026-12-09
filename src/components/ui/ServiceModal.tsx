@@ -1,5 +1,4 @@
 "use client";
-
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import type { ServiceItem } from "@/types/types";
@@ -15,14 +14,11 @@ export function ServiceModal({ service, romanIndex }: ServiceModalProps) {
 
     useEffect(() => {
         if (!open) return;
-
         const prevOverflow = document.body.style.overflow;
         document.body.style.overflow = "hidden";
-
         const handleKeyDown = (e: KeyboardEvent) => {
             if (e.key === "Escape") setOpen(false);
         };
-
         window.addEventListener("keydown", handleKeyDown);
         return () => {
             document.body.style.overflow = prevOverflow;
@@ -39,7 +35,7 @@ export function ServiceModal({ service, romanIndex }: ServiceModalProps) {
                 onClick={() => setOpen(true)}
                 className="mt-2 cursor-pointer text-left text-xs uppercase tracking-[0.18em] text-gold-500 group-hover:text-gold-300 sm:order-3 sm:mt-4 sm:text-sm after:absolute after:inset-0"
             >
-                Детальніше<span className="sr-only"> про {service.title.toLowerCase()}</span>
+                Read more<span className="sr-only"> about {service.title.toLowerCase()}</span>
             </button>
 
             {open &&
@@ -59,7 +55,7 @@ export function ServiceModal({ service, romanIndex }: ServiceModalProps) {
                             <div className="flex items-start justify-between gap-4 border-b border-line p-6 sm:p-8">
                                 <div>
                                     <p className="eyebrow">
-                                        Напрям практики{romanIndex ? ` · ${romanIndex}` : ""}
+                                        Practice area{romanIndex ? ` · ${romanIndex}` : ""}
                                     </p>
                                     <h3
                                         id="service-modal-title"
@@ -68,11 +64,10 @@ export function ServiceModal({ service, romanIndex }: ServiceModalProps) {
                                         {service.title}
                                     </h3>
                                 </div>
-
                                 <button
                                     type="button"
                                     onClick={() => setOpen(false)}
-                                    aria-label="Закрити вікно"
+                                    aria-label="Close window"
                                     className="flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center border border-line text-muted transition-colors hover:border-gold-500 hover:text-gold-300"
                                 >
                                     <svg
@@ -96,7 +91,7 @@ export function ServiceModal({ service, romanIndex }: ServiceModalProps) {
                                 {details && details.items.length > 0 && (
                                     <div className="mt-6 border-t border-line pt-6">
                                         <h4 className="text-xs uppercase tracking-[0.18em] text-gold-300">
-                                            {details.itemsTitle ?? "Що ми робимо:"}
+                                            {details.itemsTitle ?? "What we do:"}
                                         </h4>
                                         <ul className="mt-4 space-y-2.5 text-sm leading-relaxed sm:text-base">
                                             {details.items.map((item) => (
@@ -125,20 +120,20 @@ export function ServiceModal({ service, romanIndex }: ServiceModalProps) {
                                     onClick={() => setOpen(false)}
                                     className="text-xs uppercase tracking-[0.18em] text-gold-300 transition-colors hover:text-gold sm:text-sm"
                                 >
-                                    { details?.btn ?? "Отримати консультацію →"}
+                                    { details?.btn ?? "Get a consultation →"}
                                 </a>
                                 <Link
                                     href={`/poslugy/${service.slug}`}
                                     className="inline-flex items-center justify-center border border-gold-500/70 px-7 py-4 text-sm font-semibold uppercase tracking-[0.16em] text-gold-300 transition hover:bg-gold-500/10"
                                 >
-                                    Докладніше на сторінці
+                                    More details on page
                                 </Link>
                                 <button
                                     type="button"
                                     onClick={() => setOpen(false)}
                                     className="cursor-pointer text-xs uppercase tracking-[0.18em] text-muted transition-colors hover:text-gold-300"
                                 >
-                                    Закрити
+                                    Close
                                 </button>
                             </div>
                         </div>
